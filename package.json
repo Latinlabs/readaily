@@ -1,0 +1,19 @@
+{
+  "name": "readaily",
+  "version": "1.0.0",
+  "description": "Readaily - 个人阅读网站：Telegram 频道和 X 关注信息流摘要",
+  "type": "module",
+  "scripts": {
+    "prebuild": "node scripts/build-articles.js",
+    "build": "npm run prebuild",
+    "dev": "npm run prebuild && wrangler dev",
+    "deploy": "npm run prebuild && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.95.0"
+  },
+  "dependencies": {
+    "marked": "^11.1.1",
+    "js-yaml": "^4.1.0"
+  }
+}

@@ -1,0 +1,11 @@
+name = "readaily"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Assets binding for serving static files
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Environment variables will be set via wrangler secret
+# PUBLISH_TOKEN - secret for authenticated publishing
